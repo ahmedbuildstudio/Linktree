@@ -6,7 +6,7 @@ const Navbar = () => {
     <nav className=' bg-white w-[92%] right-[4%] top-[2vh] fixed absolute  rounded-full border-2 border-gray-300
      flex shadow-md'>
       
-        <a  href="http://localhost:3000/" className='h-18 flex-rounded-full flex items-center justify-center pl-8'>
+        <a  href="/" className='h-18 flex-rounded-full flex items-center justify-center pl-8'>
           <Image 
             className='h-[45%] w-[90%] ' 
             src="https://i.ibb.co/twKG1ShB/logo-removebg-preview.png" 

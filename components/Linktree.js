@@ -244,12 +244,7 @@ const Linktree = () => {
             </div>
           </div>
 
-          <div className="absolute -top-5 -right-2 sm:-right-6 w-16 h-16 sm:w-20 sm:h-20 bg-white/10 backdrop-blur-md border border-white/30 rounded-3xl flex items-center justify-center text-4xl shadow-xl rotate-12">
-            <img src="joystick.png" className="w-10 h-10 sm:w-12 sm:h-12" />
-          </div>
-          <div className="absolute -bottom-6 -left-2 sm:-left-8 w-14 h-14 sm:w-16 sm:h-16 bg-white/10 backdrop-blur-md border border-white/30 rounded-3xl flex items-center justify-center text-4xl shadow-xl -rotate-12">
-            <img src="headphones.png" className="w-9 h-9 sm:w-12 sm:h-12" />
-          </div>
+          {/* Decorative elements removed - images not found in public folder */}
         </div>
 
       </div>
